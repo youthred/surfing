@@ -1,31 +1,109 @@
 <!DOCTYPE html>
-<html lang="zh-cn">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="renderer" content="webkit">
     <meta name="viewport" content="width=device-width, initial-scale=1.0,maximum-scale=5.0">
-    <title>Surfing</title>
-    <link rel="icon" class="js-site-favicon" type="image/svg+xml"
-          href="https://github.githubassets.com/favicons/favicon.svg"
-          data-base-href="https://github.githubassets.com/favicons/favicon">
+    <title>SURFING | youthred.github.io/surfing</title>
+    <link rel="icon" href="https://avatars.githubusercontent.com/u/42837131?v=4&size=64">
     <link rel="stylesheet" href="https://unpkg.com/mdui@1.0.2/dist/css/mdui.min.css">
-    <link rel="stylesheet" href="surfing.css">
 </head>
-<body>
+<body class="mdui-drawer-body-left mdui-appbar-with-toolbar">
 
-<div class="mdui-container">
-    <div></div>
-    <div class="sites">
-        <!--<a href="https://github.com/">-->
-        <!--    <div class="site">-->
-        <!--        <img src="https://github.com/"/>-->
-        <!--        <span>Example Chip</span>-->
-        <!--    </div>-->
-        <!--</a>-->
-    </div>
+<!-- 抽屉 -->
+<div id="drawer" class="mdui-drawer">
+    <!-- accordion 为 true 时，最多只能有一个内容块处于打开状态，打开一个内容块时会关闭其他内容块。为 false 时，可同时打开多个内容块。 -->
+    <ul class="mdui-list" mdui-collapse="{accordion: false}">
+
+        <li class="mdui-list-item mdui-ripple">
+            <i class="mdui-list-item-icon mdui-icon material-icons">home</i>
+            <div class="mdui-list-item-content">Home</div>
+        </li>
+
+        <li class="mdui-list-item mdui-ripple">
+            <i class="mdui-list-item-icon mdui-icon material-icons">dashboard</i>
+            <div class="mdui-list-item-content">Dashboard</div>
+        </li>
+
+        <li class="mdui-collapse-item mdui-collapse-item-open">
+            <div class="mdui-collapse-item-header mdui-list-item mdui-ripple">
+                <img class="mdui-list-item-icon" src="https://avatars.githubusercontent.com/u/42837131?v=4&size=64">
+                <div class="mdui-list-item-content">Audience</div>
+                <i class="mdui-collapse-item-arrow mdui-icon material-icons">keyboard_arrow_down</i>
+            </div>
+            <ul class="mdui-collapse-item-body mdui-list mdui-list-dense">
+                <li class="mdui-list-item mdui-ripple">Overview</li>
+                <li class="mdui-list-item mdui-ripple">Language</li>
+                <li class="mdui-list-item mdui-ripple">Location</li>
+                <li class="mdui-list-item mdui-ripple">New vs Returning</li>
+            </ul>
+        </li>
+
+        <li class="mdui-collapse-item">
+            <div class="mdui-collapse-item-header mdui-list-item mdui-ripple">
+                <i class="mdui-list-item-icon mdui-icon material-icons">device_hub</i>
+                <div class="mdui-list-item-content">Acquisition</div>
+                <i class="mdui-collapse-item-arrow mdui-icon material-icons">keyboard_arrow_down</i>
+            </div>
+            <ul class="mdui-collapse-item-body mdui-list mdui-list-dense">
+                <li class="mdui-list-item mdui-ripple">Overview</li>
+                <li class="mdui-list-item mdui-ripple">All Traffic</li>
+                <li class="mdui-list-item mdui-ripple">Direct Traffic</li>
+                <li class="mdui-list-item mdui-ripple">Search Overview</li>
+            </ul>
+        </li>
+
+        <li class="mdui-collapse-item">
+            <div class="mdui-collapse-item-header mdui-list-item mdui-ripple">
+                <i class="mdui-list-item-icon mdui-icon material-icons">touch_app</i>
+                <div class="mdui-list-item-content">Behavior</div>
+                <i class="mdui-collapse-item-arrow mdui-icon material-icons">keyboard_arrow_down</i>
+            </div>
+            <ul class="mdui-collapse-item-body mdui-list mdui-list-dense">
+                <li class="mdui-list-item mdui-ripple">Overview</li>
+                <li class="mdui-list-item mdui-ripple">All Pages</li>
+                <li class="mdui-list-item mdui-ripple">Landing Pages</li>
+                <li class="mdui-list-item mdui-ripple">Exit Pages</li>
+            </ul>
+        </li>
+
+        <li class="mdui-list-item mdui-ripple">
+            <i class="mdui-list-item-icon mdui-icon material-icons">shopping_cart</i>
+            <div class="mdui-list-item-content">Ecommerce</div>
+        </li>
+
+    </ul>
+</div>
+
+<!-- 顶部工具栏 -->
+<div class="mdui-toolbar mdui-color-theme mdui-appbar-fixed mdui-appbar-scroll-hide mdui-shadow-5">
+    <a href="javascript:;" class="mdui-btn mdui-btn-icon" mdui-drawer="{target: '#drawer'}">
+        <i class="mdui-icon material-icons">menu</i>
+    </a>
+    <span class="mdui-typo-title">SURFING</span>
+    <div class="mdui-toolbar-spacer"></div>
+    <a href="javascript:;" class="mdui-btn mdui-btn-icon">
+        <i class="mdui-icon material-icons">search</i>
+    </a>
+    <a href="javascript:;" class="mdui-btn mdui-btn-icon">
+        <i class="mdui-icon material-icons">refresh</i>
+    </a>
+    <a href="https://github.com/youthred/surfing" target="_blank" class="mdui-btn mdui-btn-icon">
+        <img src="https://github.githubassets.com/favicons/favicon.svg" class="mdui-icon material-icons">
+    </a>
+    <a href="javascript:;" class="mdui-btn mdui-btn-icon">
+        <i class="mdui-icon material-icons">more_vert</i>
+    </a>
+</div>
+
+<!-- 主内容 -->
+<div id="main" class="mdui-container">
+    dasd
 </div>
 
 <script src="https://unpkg.com/mdui@1.0.2/dist/js/mdui.min.js"></script>
+<script src="util.js"></script>
+<script src="data.js"></script>
 <script src="surfing.js"></script>
 </body>
 </html>
